@@ -1,0 +1,78 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #f0f2f5;
+}
+
+#app {
+    width: 320px;
+    height: 500px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-card {
+    flex-grow: 1;
+    position: relative;
+    transition: transform 0.5s ease;
+}
+
+.profile-card.swiping-right {
+    transform: translateX(150%) rotate(15deg);
+}
+
+.profile-card.swiping-left {
+    transform: translateX(-150%) rotate(-15deg);
+}
+
+.profile-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.profile-info {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.profile-info h2, .profile-info p {
+    margin: 5px 0;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+button {
+    padding: 15px 25px;
+    border-radius: 50%;
+    border: none;
+    background-color: #fff;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    cursor: pointer;
+    font-size: 24px;
+}
+
+#like {
+    color: green;
+}
+
+#nope {
+    color: red;
+}

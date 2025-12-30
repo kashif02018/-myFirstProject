@@ -1,0 +1,24 @@
+{
+  "name": "app",
+  "version": "1.0.0",
+  "description": "Laravel Project Setups , Integration with Bootstrap, Authentication",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kashif02018/-myFirstProject.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/kashif02018/-myFirstProject/issues"
+  },
+  "homepage": "https://github.com/kashif02018/-myFirstProject#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
